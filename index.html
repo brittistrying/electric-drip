@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Our Website Coming Soon</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+  <style>
+    /* Root styling */
+    body {
+      background-color: #000000; /* black background */
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      text-align: center;
+      font-family: 'Inter', sans-serif; /* default font */
+      color: #ffffff;
+    }
+
+    /* Logo */
+    img {
+      max-width: 300px;
+      height: auto;
+      margin-bottom: 40px;
+    }
+
+    /* Slogan */
+    .slogan {
+      font-family: 'Playfair Display', serif; /* font-serif */
+      color: #E6A11A; /* text-primary */
+      letter-spacing: 0.025em; /* tracking-wide */
+      font-size: 18px; /* text-lg base */
+      margin: 0;
+    }
+
+    @media (min-width: 640px) {
+      .slogan {
+        font-size: 20px; /* text-xl on sm: screens */
+      }
+    }
+
+    /* Coming Soon container with shorter lines */
+    .coming-soon-container {
+      display: flex;
+      align-items: center;
+      width: 50%; /* half the width of previous 80% */
+      max-width: 400px;
+      margin-top: 20px;
+      justify-content: center;
+    }
+
+    .coming-soon-container hr {
+      flex: 1;
+      border: none;
+      height: 1px;
+      background-color: #988C81; /* muted gray-brown */
+      margin: 0 10px;
+      max-width: 40px; /* limit the line length */
+    }
+
+    /* Coming Soon text */
+    .coming-soon {
+      font-family: 'Inter', sans-serif; /* font-sans */
+      color: #988C81; /* muted foreground */
+      font-size: 12px; /* text-xs */
+      text-transform: uppercase; /* uppercase */
+      letter-spacing: 0.3em; /* tracking-[0.3em] */
+      white-space: nowrap; /* prevent wrapping */
+    }
+  </style>
+</head>
+<body>
+  <!-- Logo -->
+  <img src="logo.png" alt="Company Logo">
+
+  <!-- Slogan -->
+  <h1 class="slogan">Good Coffee, Better People</h1>
+
+  <!-- Coming Soon with shorter lines -->
+  <div class="coming-soon-container">
+    <hr>
+    <span class="coming-soon">Coming Soon</span>
+    <hr>
+  </div>
+</body>
+</html>
